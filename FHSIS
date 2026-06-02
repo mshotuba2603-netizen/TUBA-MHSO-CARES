@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TUBA MHSO CARES</title>
+
+  <style>
+
+    body{
+      font-family: Arial;
+      background:#e9eff2;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      margin:0;
+    }
+
+    .card{
+      width:700px;
+      background:#005f99;
+      color:white;
+      text-align:center;
+      padding:60px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    h1{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    p{
+      font-size:20px;
+    }
+
+    button{
+      margin-top:30px;
+      padding:15px 40px;
+      border:none;
+      border-radius:10px;
+      background:#00aa66;
+      color:white;
+      font-size:20px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#00884f;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="card">
+
+      <h1>TUBA MHSO CARES</h1>
+
+      <p>
+        Centralized Access to Reports
+      </p>
+
+      <button onclick="openSheet()">
+        Access Database
+      </button>
+
+  </div>
+
+<script>
+
+function openSheet(){
+
+   window.location.href =
+   "https://docs.google.com/spreadsheets/d/https://docs.google.com/spreadsheets/d/1pxCwIfJZLPMo5n-1SU1HzhlDphky-wCtT0FGF9VzEV0/edit?gid=239689263#gid=239689263";
+
+}
+
+</https://docs.google.com/spreadsheets/d/1pxCwIfJZLPMo5n-1SU1HzhlDphky-wCtT0FGF9VzEV0/edit?gid=239689263#gid=239689263>
+
+</body>
+</html>
